@@ -1,0 +1,11 @@
+版权所有 © 2026 chaojijunquan。保留所有权利。
+
+欢迎打开演示游玩、截图和分享链接。
+未经书面许可，不得复制、修改、重新发布、反编译本仓库里的代码和图片，也不得用于商业用途。
+本仓库只提供演示成品，不提供源码，也没有授予任何开源许可。
+
+Copyright © 2026 chaojijunquan. All rights reserved.
+
+You are welcome to play the demo, take screenshots and share the link.
+No permission is granted to copy, modify, redistribute, reverse engineer or commercially use the code or images in this repository without prior written consent.
+This repository contains a built demo only. No source code is provided and no open source license is granted.
